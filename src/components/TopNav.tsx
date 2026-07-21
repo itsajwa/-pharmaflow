@@ -29,7 +29,7 @@ export default function TopNav() {
 
         <div className="flex items-center gap-3 pl-6 border-l">
           <div className="text-right">
-            <div className="text-sm font-semibold">Mian Abdullah</div>
+            <div className="text-sm font-semibold">Ajwa </div>
             <div className="text-xs text-teal-600 -mt-0.5">Pharmacist</div>
           </div>
           <div className="w-8 h-8 bg-violet-100 text-violet-700 rounded-2xl flex items-center justify-center font-semibold ring-2 ring-white">

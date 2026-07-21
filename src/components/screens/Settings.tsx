@@ -70,7 +70,7 @@ export default function Settings({ state }: { state: AppState }) {
                     MA
                   </div>
                   <div>
-                    <div className="font-semibold text-lg">Mian Abdullah</div>
+                    <div className="font-semibold text-lg">Ajwa </div>
                     <div className="text-sm text-slate-500">Pharmacist • Admin</div>
                     <button className="mt-2 text-xs text-teal-600 hover:underline">Change photo</button>
                   </div>
@@ -79,7 +79,7 @@ export default function Settings({ state }: { state: AppState }) {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div>
                     <label className="text-xs font-medium text-slate-600 uppercase tracking-wide">Full Name</label>
-                    <input defaultValue="Mian Abdullah" className="mt-1.5 w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm outline-none focus:ring-2 focus:ring-teal-200" />
+                    <input defaultValue="Ajwa " className="mt-1.5 w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm outline-none focus:ring-2 focus:ring-teal-200" />
                   </div>
                   <div>
                     <label className="text-xs font-medium text-slate-600 uppercase tracking-wide">Email</label>

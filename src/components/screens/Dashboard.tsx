@@ -21,7 +21,7 @@ export default function Dashboard({ state }: { state: AppState }) {
       {/* Header */}
       <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 sm:gap-4">
         <div>
-          <h1 className="text-2xl sm:text-3xl lg:text-4xl font-semibold tracking-tight">Good morning,<br className="sm:hidden" /> Mian Abdullah 👋</h1>
+          <h1 className="text-2xl sm:text-3xl lg:text-4xl font-semibold tracking-tight">Good morning,<br className="sm:hidden" /> Ajwa  👋</h1>
           <p className="text-sm sm:text-base text-slate-500 mt-1">Here's what's happening today</p>
         </div>
         <div className="flex gap-2 text-xs sm:text-sm overflow-x-auto no-scrollbar">

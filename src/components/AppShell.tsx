@@ -211,7 +211,7 @@ export default function AppShell({ state }: { state: AppState }) {
               MA
             </div>
             <div className="flex-1 min-w-0 text-left">
-              <div className="text-sm font-semibold truncate">Mian Abdullah</div>
+              <div className="text-sm font-semibold truncate">Ajwa </div>
               <div className="text-xs text-emerald-600 flex items-center gap-1">
                 <span className="w-1.5 h-1.5 bg-emerald-500 rounded-full"></span> Admin
               </div>
